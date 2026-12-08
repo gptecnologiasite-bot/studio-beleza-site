@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Studio Beleza — Salão de Beleza</title>
+  <meta name="description" content="Studio Beleza: corte, coloração, manicure, maquiagem e tratamentos capilares. Agende seu horário pelo WhatsApp." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="pular" href="#inicio">Pular para o conteúdo</a>
+
+  <!-- ===== Cabeçalho ===== -->
+  <header class="topo" id="topo">
+    <a class="logo" href="#inicio" aria-label="Studio Beleza — início">
+      <span class="logo-marca" aria-hidden="true">SB</span>
+      <span class="logo-texto">Studio <strong>Beleza</strong></span>
+    </a>
+    <button class="menu-btn" id="btnMenu" aria-label="Abrir menu" aria-expanded="false" aria-controls="menuPrincipal">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="menu" id="menuPrincipal" aria-label="Menu principal">
+      <a href="#inicio">Início</a>
+      <a href="#experiencia">Experiência</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#depoimentos">Depoimentos</a>
+      <a href="#contato">Contato</a>
+      <a href="#agendar" class="btn btn-primario btn-pequeno">Agendar horário</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== Seção 1: Início ===== -->
+    <section class="hero" id="inicio">
+      <div class="hero-texto revelar">
+        <p class="eyebrow">Beleza • Cuidado • Autoestima</p>
+        <h1>Realce a sua beleza <em>todos os dias</em></h1>
+        <p class="hero-sub">
+          Corte, coloração, manicure, maquiagem e tratamentos capilares feitos por
+          profissionais experientes, em um espaço pensado para você relaxar e sair
+          renovada.
+        </p>
+        <div class="hero-acoes">
+          <a class="btn btn-primario" href="#agendar">Agendar horário</a>
+          <a class="btn btn-secundario" href="#servicos">Ver serviços</a>
+        </div>
+        <ul class="hero-numeros">
+          <li><strong>4,9 ★</strong><span>avaliação dos clientes</span></li>
+          <li><strong>+10 anos</strong><span>de experiência</span></li>
+          <li><strong>+5 mil</strong><span>clientes atendidas</span></li>
+        </ul>
+      </div>
+      <div class="hero-foto revelar">
+        <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&amp;fit=crop&amp;w=1000&amp;q=80"
+             data-fallback="https://picsum.photos/seed/salao1/1000/1200"
+             alt="Interior de um salão de beleza elegante" width="1000" height="1200" fetchpriority="high" />
+        <p class="hero-selo">Atendimento<br /><strong>com hora marcada</strong></p>
+      </div>
+    </section>
+
+    <!-- ===== Seção 2: Experiência ===== -->
+    <section class="secao experiencia" id="experiencia">
+      <div class="experiencia-foto revelar">
+        <img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&amp;fit=crop&amp;w=1000&amp;q=80"
+             data-fallback="https://picsum.photos/seed/salao2/1000/800"
+             alt="Profissional cuidando da beleza de uma cliente" width="1000" height="800" loading="lazy" />
+      </div>
+      <div class="revelar">
+        <p class="eyebrow">Nossa experiência</p>
+        <h2>Momentos de cuidado feitos para você</h2>
+        <p>
+          No Studio Beleza, cada atendimento começa com uma conversa para entender
+          o que você procura: um novo visual, uma ocasião especial ou apenas um
+          momento de pausa na rotina.
+        </p>
+        <ul class="checklist">
+          <li>Produtos profissionais e originais</li>
+          <li>Equipe especializada e atualizada nas tendências</li>
+          <li>Ambiente limpo, confortável e acolhedor</li>
+          <li>Agendamento rápido pelo WhatsApp</li>
+        </ul>
+        <div class="galeria-mini">
+          <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&amp;fit=crop&amp;w=500&amp;q=80" data-fallback="https://picsum.photos/seed/salao3/500/400" alt="Cabelo sendo penteado no salão" loading="lazy" />
+          <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&amp;fit=crop&amp;w=500&amp;q=80" data-fallback="https://picsum.photos/seed/salao4/500/400" alt="Unhas sendo cuidadas" loading="lazy" />
+          <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&amp;fit=crop&amp;w=500&amp;q=80" data-fallback="https://picsum.photos/seed/salao5/500/400" alt="Maquiagem sendo aplicada" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Seção 3: Serviços ===== -->
+    <section class="secao" id="servicos">
+      <p class="eyebrow centro">Nossos serviços</p>
+      <h2 class="centro">Escolha o serviço ideal para você</h2>
+      <p class="subtitulo centro">Toque em “Quero agendar” e o serviço já entra no formulário de agendamento.</p>
+
+      <div class="servicos-grade">
+        <article class="servico revelar">
+          <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&amp;fit=crop&amp;w=700&amp;q=80" data-fallback="https://picsum.photos/seed/serv1/700/420" alt="Corte de cabelo feminino" loading="lazy" />
+          <div class="servico-corpo">
+            <h3>Corte &amp; Escova</h3>
+            <p>Corte personalizado, lavagem e escova com finalização.</p>
+            <p class="preco">a partir de <strong>R$ 90</strong></p>
+            <button class="btn btn-primario btn-largo" data-servico="Corte & Escova">Quero agendar</button>
+          </div>
+        </article>
+
+        <article class="servico revelar">
+          <img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&amp;fit=crop&amp;w=700&amp;q=80" data-fallback="https://picsum.photos/seed/serv2/700/420" alt="Coloração de cabelo" loading="lazy" />
+          <div class="servico-corpo">
+            <h3>Coloração &amp; Luzes</h3>
+            <p>Coloração, mechas e luzes com produtos que protegem os fios.</p>
+            <p class="preco">a partir de <strong>R$ 180</strong></p>
+            <button class="btn btn-primario btn-largo" data-servico="Coloração & Luzes">Quero agendar</button>
+          </div>
+        </article>
+
+        <article class="servico revelar">
+          <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&amp;fit=crop&amp;w=700&amp;q=80" data-fallback="https://picsum.photos/seed/serv3/700/420" alt="Manicure com unhas vermelhas" loading="lazy" />
+          <div class="servico-corpo">
+            <h3>Manicure &amp; Pedicure</h3>
+            <p>Cutilagem, esmaltação e cuidados completos para mãos e pés.</p>
+            <p class="preco">a partir de <strong>R$ 70</strong></p>
+            <button class="btn btn-primario btn-largo" data-servico="Manicure & Pedicure">Quero agendar</button>
+          </div>
+        </article>
+
+        <article class="servico revelar">
+          <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&amp;fit=crop&amp;w=700&amp;q=80" data-fallback="https://picsum.photos/seed/serv4/700/420" alt="Maquiagem profissional" loading="lazy" />
+          <div class="servico-corpo">
+            <h3>Maquiagem</h3>
+            <p>Maquiagem para festas, eventos e fotos, com produtos de qualidade.</p>
+            <p class="preco">a partir de <strong>R$ 120</strong></p>
+            <button class="btn btn-primario btn-largo" data-servico="Maquiagem">Quero agendar</button>
+          </div>
+        </article>
+
+        <article class="servico revelar">
+          <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&amp;fit=crop&amp;w=700&amp;q=80" data-fallback="https://picsum.photos/seed/serv5/700/420" alt="Produtos de beleza e maquiagem" loading="lazy" />
+          <div class="servico-corpo">
+            <h3>Sobrancelhas &amp; Cílios</h3>
+            <p>Design de sobrancelhas, coloração e extensão de cílios.</p>
+            <p class="preco">a partir de <strong>R$ 60</strong></p>
+            <button class="btn btn-primario btn-largo" data-servico="Sobrancelhas & Cílios">Quero agendar</button>
+          </div>
+        </article>
+
+        <article class="servico revelar">
+          <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&amp;fit=crop&amp;w=700&amp;q=80" data-fallback="https://picsum.photos/seed/serv6/700/420" alt="Tratamento e spa" loading="lazy" />
+          <div class="servico-corpo">
+            <h3>Tratamento Capilar</h3>
+            <p>Hidratação profunda, reconstrução e cronograma capilar.</p>
+            <p class="preco">a partir de <strong>R$ 110</strong></p>
+            <button class="btn btn-primario btn-largo" data-servico="Tratamento Capilar">Quero agendar</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Seção 4: Agendamento ===== -->
+    <section class="secao agendar-fundo" id="agendar">
+      <div class="agendar-grade">
+        <div class="revelar">
+          <p class="eyebrow">Agende seu horário</p>
+          <h2>Reserve em menos de 1 minuto</h2>
+          <p class="subtitulo esquerda">
+            Preencha os dados abaixo. Ao enviar, abrimos o WhatsApp com a mensagem
+            pronta — é só apertar enviar para confirmar.
+          </p>
+          <div class="horarios-card">
+            <h3>Horário de funcionamento</h3>
+            <ul>
+              <li><span>Terça a sexta</span><strong>09h às 19h</strong></li>
+              <li><span>Sábado</span><strong>09h às 18h</strong></li>
+              <li><span>Domingo e segunda</span><strong>Fechado</strong></li>
+            </ul>
+          </div>
+        </div>
+
+        <form class="form-agendar revelar" id="formAgendar">
+          <label>
+            Seu nome
+            <input type="text" id="campoNome" name="nome" placeholder="Ex.: Maria Silva" required autocomplete="name" />
+          </label>
+          <label>
+            Serviço
+            <select id="campoServico" name="servico" required>
+              <option value="" disabled selected>Selecione um serviço</option>
+              <option>Corte &amp; Escova</option>
+              <option>Coloração &amp; Luzes</option>
+              <option>Manicure &amp; Pedicure</option>
+              <option>Maquiagem</option>
+              <option>Sobrancelhas &amp; Cílios</option>
+              <option>Tratamento Capilar</option>
+            </select>
+          </label>
+          <div class="form-linha">
+            <label>
+              Data
+              <input type="date" id="campoData" name="data" required />
+            </label>
+            <label>
+              Horário
+              <select id="campoHora" name="hora" required>
+                <option value="" disabled selected>Selecione</option>
+                <option>09:00</option><option>10:00</option><option>11:00</option>
+                <option>13:00</option><option>14:00</option><option>15:00</option>
+                <option>16:00</option><option>17:00</option><option>18:00</option>
+              </select>
+            </label>
+          </div>
+          <label>
+            Algum pedido especial? (opcional)
+            <textarea id="campoObs" name="observacao" rows="3" placeholder="Ex.: prefiro a primeira profissional disponível"></textarea>
+          </label>
+          <button class="btn btn-primario btn-largo" type="submit">Agendar pelo WhatsApp</button>
+          <p class="form-aviso" id="formAviso" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===== Seção 5: Depoimentos ===== -->
+    <section class="secao" id="depoimentos">
+      <p class="eyebrow centro">Prova social</p>
+      <h2 class="centro">Quem veio, gostou — e voltou</h2>
+      <div class="depoimentos-grade">
+        <blockquote class="depoimento revelar">
+          <p class="estrelas" aria-label="Avaliação 5 de 5">★★★★★</p>
+          <p>“Fiz luzes e amei o resultado. Atendimento impecável do início ao fim, já virei cliente fixa.”</p>
+          <cite>— Juliana M.</cite>
+        </blockquote>
+        <blockquote class="depoimento revelar">
+          <p class="estrelas" aria-label="Avaliação 5 de 5">★★★★★</p>
+          <p>“Ambiente lindo e cheiroso, profissionais super atenciosas. A maquiagem do meu casamento ficou perfeita!”</p>
+          <cite>— Camila R.</cite>
+        </blockquote>
+        <blockquote class="depoimento revelar">
+          <p class="estrelas" aria-label="Avaliação 5 de 5">★★★★★</p>
+          <p>“Agendei pelo WhatsApp em 1 minuto e fui atendida no horário exato. Recomendo demais.”</p>
+          <cite>— Fernanda L.</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ===== Seção 6: Contato ===== -->
+    <section class="secao contato-fundo" id="contato">
+      <p class="eyebrow centro">Contato</p>
+      <h2 class="centro">Venha nos visitar</h2>
+      <div class="contato-grade">
+        <div class="contato-card revelar">
+          <h3>Endereço</h3>
+          <p>Av. Principal, 1000 — Centro<br />São Paulo/SP</p>
+          <a class="btn btn-secundario" href="https://www.google.com/maps/search/?api=1&amp;query=sal%C3%A3o+de+beleza+São+Paulo" target="_blank" rel="noopener">Como chegar ↗</a>
+        </div>
+        <div class="contato-card revelar">
+          <h3>WhatsApp</h3>
+          <p>(11) 99999-9999<br />Ter a sáb, das 9h às 19h</p>
+          <a class="btn btn-primario" href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Quero%20agendar%20um%20hor%C3%A1rio%20no%20Studio%20Beleza." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+        </div>
+        <div class="contato-card revelar">
+          <h3>Redes sociais</h3>
+          <p>Instagram: @studiobeleza<br />E-mail: contato@studiobeleza.com.br</p>
+          <a class="btn btn-secundario" href="https://www.instagram.com" target="_blank" rel="noopener">Seguir no Instagram ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p><strong>Studio Beleza</strong> — site de exemplo seguindo o tutorial do canal Dan Diniz.</p>
+    <p>© <span id="anoAtual">2026</span> Studio Beleza. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
